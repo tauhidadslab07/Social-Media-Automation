@@ -53,16 +53,16 @@ async function runDailyPost() {
     return;
   }
 
-  // Safety Check 2: Time Check (Ensure posting happens in the evening at or after 8:30 PM BST / 20:30, or if running manually)
+  // Safety Check 2: Time Check (Ensure posting happens at or after 3:00 PM BST / 15:00, or if running manually)
   // Current local time hour in BST (+6):
   const bstHour = (now.getUTCHours() + 6) % 24;
   const bstMinute = now.getUTCMinutes();
-  const isEveningWindow = (bstHour > 20) || (bstHour === 20 && bstMinute >= 30) || (bstHour < 4); // 8:30 PM to 4:00 AM window
+  const isTimeWindow = (bstHour >= 15) || (bstHour < 4); // 3:00 PM onwards window
   const isForcedManual = process.argv.includes('--force');
 
-  if (!isEveningWindow && !isForcedManual) {
-    console.log(`[Scheduler] Current BST time is ${bstHour}:${bstMinute}. Waiting for scheduled evening time (8:30 PM BST).`);
-    console.log("[Scheduler] Skipping premature morning/afternoon post.");
+  if (!isTimeWindow && !isForcedManual) {
+    console.log(`[Scheduler] Current BST time is ${bstHour}:${bstMinute}. Waiting for scheduled time (3:00 PM BST).`);
+    console.log("[Scheduler] Skipping premature morning post.");
     return;
   }
 
