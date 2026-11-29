@@ -1,130 +1,45 @@
 {
-  "current_day": 16,
+  "paused": true,
+  "current_day": 5,
   "history": [
     {
       "day": 1,
-      "date": "2026-11-01",
-      "item": "The LEGO Brick",
-      "facebook_post_id": "1325501797313655_122117075265499771",
-      "linkedin_post_id": "urn:li:share:7522541700083548160",
+      "date": "2026-11-25",
+      "item": "Server-Side Tracking #1",
+      "facebook_post_id": "1325501797313655_122124766221499771",
+      "linkedin_post_id": "urn:li:share:7531443051391582208",
       "status": "PUBLISHED"
     },
     {
       "day": 2,
-      "date": "2026-11-01",
-      "item": "The Safety Pin",
-      "status": "SKIPPED_BY_USER"
+      "date": "2026-11-26",
+      "item": "Server-Side Tracking #2",
+      "facebook_post_id": "1325501797313655_122124910557499771",
+      "linkedin_post_id": "urn:li:share:7531692823666905089",
+      "status": "PUBLISHED"
     },
     {
       "day": 3,
-      "date": "2026-11-02",
-      "item": "The BIC Cristal Pen",
-      "facebook_post_id": "1325501797313655_122117559129499771",
-      "linkedin_post_id": "urn:li:share:7523063206248972289",
+      "date": "2026-11-27",
+      "item": "Server-Side Tracking #3",
+      "facebook_post_id": "1325501797313655_122125163175499771",
+      "linkedin_post_id": "urn:li:share:7532068905075392512",
       "status": "PUBLISHED"
     },
     {
       "day": 4,
-      "date": "2026-11-03",
-      "item": "WD-40 Formula",
-      "facebook_post_id": "1325501797313655_122117940471499771",
-      "linkedin_post_id": "urn:li:share:7523464390915047428",
+      "date": "2026-11-28",
+      "item": "Server-Side Tracking #4",
+      "facebook_post_id": "1325501797313655_122125400589499771",
+      "linkedin_post_id": "urn:li:share:7532436836351401984",
       "status": "PUBLISHED"
     },
     {
       "day": 5,
-      "date": "2026-11-04",
-      "item": "Standard Shipping Container",
-      "facebook_post_id": "1325501797313655_122118149955499771",
-      "linkedin_post_id": "urn:li:share:7523697955804102657",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 6,
-      "date": "2026-11-05",
-      "item": "Zippo Lifetime Guarantee",
-      "facebook_post_id": "1325501797313655_122118375459499771",
-      "linkedin_post_id": "urn:li:share:7523941423180652544",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 7,
-      "date": "2026-11-06",
-      "item": "The Gem Paperclip",
-      "facebook_post_id": "1325501797313655_122119033683499771",
-      "linkedin_post_id": "urn:li:share:7524532193881317377",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 8,
-      "date": "2026-11-07",
-      "item": "The AIDA Funnel",
-      "facebook_post_id": "1325501797313655_122119413261499771",
-      "linkedin_post_id": "urn:li:share:7524886335858446336",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 9,
-      "date": "2026-11-08",
-      "item": "The QWERTY Keyboard",
-      "facebook_post_id": "1325501797313655_122119836399499771",
-      "linkedin_post_id": "urn:li:share:7525234927383207936",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 10,
-      "date": "2026-11-10",
-      "item": "Post-it Notes",
-      "facebook_post_id": "1325501797313655_122120507325499771",
-      "linkedin_post_id": "urn:li:share:7525953828291100672",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 11,
-      "date": "2026-11-15",
-      "item": "Lodge Cast Iron Skillet",
-      "facebook_post_id": "1325501797313655_122122039047499771",
-      "linkedin_post_id": "urn:li:share:7527745909384974336",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 12,
-      "date": "2026-11-16",
-      "item": "Swiss Army Knife",
-      "facebook_post_id": "1325501797313655_122122283529499771",
-      "linkedin_post_id": "urn:li:share:7528102190234710017",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 13,
-      "date": "2026-11-17",
-      "item": "The Crown Cork & Bottle Opener",
-      "facebook_post_id": "1325501797313655_122122571475499771",
-      "linkedin_post_id": "urn:li:share:7528508417657839616",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 14,
-      "date": "2026-11-20",
-      "item": "The Wooden Pencil",
-      "facebook_post_id": "1325501797313655_122123190933499771",
-      "linkedin_post_id": "urn:li:share:7529368672734363648",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 15,
-      "date": "2026-11-21",
-      "item": "The Spring Mousetrap",
-      "facebook_post_id": "1325501797313655_122123482533499771",
-      "linkedin_post_id": "urn:li:share:7529788181769285632",
-      "status": "PUBLISHED"
-    },
-    {
-      "day": 16,
-      "date": "2026-11-24",
-      "item": "The Umbrella Mechanism",
-      "facebook_post_id": "1325501797313655_122124247815499771",
-      "linkedin_post_id": "urn:li:share:7530809057075634176",
+      "date": "2026-11-29",
+      "item": "Server-Side Tracking #5",
+      "facebook_post_id": "1325501797313655_122125687935499771",
+      "linkedin_post_id": "urn:li:share:7532854300205686784",
       "status": "PUBLISHED"
     }
   ]

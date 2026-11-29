@@ -43,6 +43,13 @@ async function runDailyPost() {
   const state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
   const topics = JSON.parse(fs.readFileSync(topicsPath, 'utf8'));
 
+  // Safety Check 0: Emergency Kill Switch / Pause Check
+  if (state.paused === true || process.env.AUTO_POST_DISABLED === 'true') {
+    console.log('[AUTO-POST PAUSED] All posts are currently turned OFF by user request.');
+    console.log('[Scheduler] Exiting without publishing.');
+    return;
+  }
+
   // Safety Check 1: Check if a post was already published today
   const now = new Date();
   const todayStr = now.toISOString().split('T')[0];
@@ -84,12 +91,47 @@ async function runDailyPost() {
 
   if (!fs.existsSync(imagePath)) {
     console.log(`Warning: Image for Day ${topic.day} not found at ${imagePath}. Checking fallback.`);
-    const fallbackPath = "C:/Users/HP/.gemini/antigravity/brain/0d49db28-ded0-4a58-87ae-2e8a192c86ba/tauhidul_lego_poster_v3_1793360620777.jpg";
+    const fallbackPath = path.join(__dirname, "day_1_poster.jpg");
     if (fs.existsSync(fallbackPath)) imagePath = fallbackPath;
   }
 
-  let caption = "";
-  if (topic.day === 3) {
+  // Server-Side Tracking caption generator
+  function buildServerSideCaption(topic) {
+    return `🚨 ${topic.headline}
+
+Your Shopify dashboard is lying to you.
+
+If it's showing higher **revenue than what lands in your bank account** — your server-side tracking is broken, and your ad algorithm is optimizing on pure fiction.
+
+→ 25-35 % of your real sales data is vanishing.
+→ Meta Advantage+ is chasing cheap clicks — not high-LTV buyers.
+→ Your ROAS number? A lie. Your CPA? Inflated. Your budget? Bleeding.
+
+Here's what a broken server-side setup actually costs you:
+✘ $3,000–$4,000 lost per $10k ad spend
+✘ CPA jumps 20-30 % higher than it should be
+✘ ROAS drops 15-25 % below true performance
+✘ GDPR compliance risk from incomplete data
+
+I'll find your exact leak in 5 minutes. No sales pitch. No slides.
+
+I'll check 3 things:
+1️⃣ Server-Side Pulse – verify CNAME, SSL & CAPI endpoint → 100 % conversion capture
+2️⃣ Attribution Integrity – audit event_id deduplication & EMQ scores → no more fake ROAS
+3️⃣ Cross-Platform Sync – compare Shopify, Ads Manager & bank deposits → show you the exact dollar leak
+
+Stop the bleed. Lower your CPA. Restore the margins you've been missing.
+
+🌐 Visit : http://tauhidadslab.com/
+📲 Call : +8801624608468
+📅 Book a Free 30-Min Strategy Call: https://calendly.com/tauhidadslab/30min
+
+#ServerSideTracking #EcommerceGrowth #MetaCAPI #AdSpendLeak #FreeAudit #ProfitLeakAudit #TauhidAdsLab #DigitalMarketing`;
+  }
+
+  let caption = buildServerSideCaption(topic);
+
+  if (false && topic.day === 3) {
     caption = `In 1950, Marcel Bich launched a simple clear plastic ballpoint pen with a blue cap.
 
 Today, in 2026, the BIC Cristal looks virtually identical.

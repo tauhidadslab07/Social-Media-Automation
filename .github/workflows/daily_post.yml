@@ -1,10 +1,11 @@
 name: Tauhid Ads Lab - Daily Single Post (3:00 PM BST)
 
-on:
-  schedule:
-    # Daily at 3:00 PM BST (09:00 UTC)
-    - cron: '0 9 * * *'
+# on:
+#   schedule:
+#     # Daily at 3:00 PM BST (09:00 UTC)
+#     - cron: '0 9 * * *'
 
+on:
   # Allows manual triggering anytime for testing or selecting a specific day
   workflow_dispatch:
     inputs:

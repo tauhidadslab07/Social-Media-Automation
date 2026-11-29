@@ -13,6 +13,16 @@ from social_poster import (
 load_dotenv()
 
 def run_automation():
+    import json
+    if os.path.exists("published_state.json"):
+        try:
+            with open("published_state.json", "r", encoding="utf-8") as f:
+                if json.load(f).get("paused") is True:
+                    print("[AUTO-POST PAUSED] All posts are currently turned OFF by user request.")
+                    return
+        except Exception:
+            pass
+
     print("=" * 70)
     print("🚀 Tauhid Ads Lab - Multi-Channel Social Media Automation Engine")
     print("🎯 Target Platforms: Facebook Page, Instagram (@tauhidadslab), LinkedIn Profile")

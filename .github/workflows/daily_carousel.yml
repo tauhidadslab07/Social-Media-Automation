@@ -3,7 +3,7 @@ name: Tauhid Ads Lab - Daily Carousel Post (7:00 PM BST)
 on:
   schedule:
     # Daily at 7:00 PM BST (13:00 UTC)
-    - cron: '0 13 * * *'
+    # - cron: '0 13 * * *'
 
   # Allows manual triggering anytime for testing or selecting a specific day
   workflow_dispatch:
