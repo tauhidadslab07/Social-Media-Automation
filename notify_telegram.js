@@ -9,6 +9,34 @@ try {
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || '9160899537:AAEfztioL4NVG8c_RRUHYscLCcBGK2kAVIA';
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID || '6096642555';
 
+async function sendTelegramMessage(message) {
+  if (!CHAT_ID) {
+    console.log('[Telegram] No TELEGRAM_CHAT_ID provided. Skipping alert.');
+    return false;
+  }
+
+  const payload = {
+    chat_id: CHAT_ID,
+    text: message,
+    parse_mode: 'HTML',
+    disable_web_page_preview: false,
+  };
+
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const result = await res.json();
+    console.log('[Telegram] Notification sent result:', result.ok ? 'SUCCESS' : result);
+    return Boolean(result.ok);
+  } catch (err) {
+    console.error('[Telegram] Failed to send notification:', err.message);
+    return false;
+  }
+}
+
 async function sendTelegramAlert() {
   if (!CHAT_ID) {
     console.log('[Telegram] No TELEGRAM_CHAT_ID provided. Skipping alert.');
@@ -81,4 +109,4 @@ if (require.main === module) {
   sendTelegramAlert().catch(console.error);
 }
 
-module.exports = { sendTelegramAlert };
+module.exports = { sendTelegramAlert, sendTelegramMessage };

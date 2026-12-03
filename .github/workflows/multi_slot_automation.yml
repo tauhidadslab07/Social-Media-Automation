@@ -1,0 +1,111 @@
+name: Tauhid Ads Lab - 3-Slot Reddit Automation
+
+on:
+  schedule:
+    # 1. Google Ads (Europe Local): Prep at 1:30 PM BST (07:30 UTC), Publish at 3:00 PM BST (09:00 UTC)
+    - cron: '30 7 * * *'
+    - cron: '0 9 * * *'
+    # 2. Facebook Ads (Europe Local): Prep at 5:30 PM BST (11:30 UTC), Publish at 7:00 PM BST (13:00 UTC)
+    - cron: '30 11 * * *'
+    - cron: '0 13 * * *'
+    # 3. Server-Side Tracking / Meta CAPI: Prep at 12:00 AM BST (18:00 UTC), Publish at 1:00 AM BST (19:00 UTC)
+    - cron: '0 18 * * *'
+    - cron: '0 19 * * *'
+
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'Action (prep or publish)'
+        required: true
+        default: 'prep'
+        type: choice
+        options:
+          - prep
+          - publish
+      slot:
+        description: 'Slot (google_ads, facebook_ads, or server_side)'
+        required: true
+        default: 'google_ads'
+        type: choice
+        options:
+          - google_ads
+          - facebook_ads
+          - server_side
+
+permissions:
+  contents: write
+
+jobs:
+  run-slot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Node Dependencies
+        run: npm ci || npm install
+
+      - name: Determine Action and Slot
+        id: target
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "action=${{ inputs.action }}" >> $GITHUB_OUTPUT
+            echo "slot=${{ inputs.slot }}" >> $GITHUB_OUTPUT
+          else
+            case "${{ github.event.schedule }}" in
+              "30 7 * * *")
+                echo "action=prep" >> $GITHUB_OUTPUT
+                echo "slot=google_ads" >> $GITHUB_OUTPUT
+                ;;
+              "0 9 * * *")
+                echo "action=publish" >> $GITHUB_OUTPUT
+                echo "slot=google_ads" >> $GITHUB_OUTPUT
+                ;;
+              "30 11 * * *")
+                echo "action=prep" >> $GITHUB_OUTPUT
+                echo "slot=facebook_ads" >> $GITHUB_OUTPUT
+                ;;
+              "0 13 * * *")
+                echo "action=publish" >> $GITHUB_OUTPUT
+                echo "slot=facebook_ads" >> $GITHUB_OUTPUT
+                ;;
+              "0 18 * * *")
+                echo "action=prep" >> $GITHUB_OUTPUT
+                echo "slot=server_side" >> $GITHUB_OUTPUT
+                ;;
+              "0 19 * * *")
+                echo "action=publish" >> $GITHUB_OUTPUT
+                echo "slot=server_side" >> $GITHUB_OUTPUT
+                ;;
+              *)
+                echo "Unknown schedule: ${{ github.event.schedule }}"
+                exit 1
+                ;;
+            esac
+          fi
+
+      - name: Execute Slot Task
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID || '1325501797313655' }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN || 'urn:li:person:1AdMFsDmDj' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || '9160899537:AAEfztioL4NVG8c_RRUHYscLCcBGK2kAVIA' }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '6096642555' }}
+        run: |
+          node slot_automation.js ${{ steps.target.outputs.action }} ${{ steps.target.outputs.slot }}
+
+      - name: Commit & Push Queue/State Updates
+        if: always()
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add published_state.json daily_queue.json queue/ || true
+          git commit -m "chore(auto): update ${{ steps.target.outputs.slot }} ${{ steps.target.outputs.action }} [skip ci]" || echo "No changes to commit"
+          git push || true
