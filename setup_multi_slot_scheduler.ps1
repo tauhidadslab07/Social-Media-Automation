@@ -15,7 +15,7 @@ $Jobs = @(
     @{ Name = "TauhidAds_ServerSide_Publish"; Action = "publish"; Slot = "server_side";  Time = "01:00" }  # 1:00 AM BST
 )
 
-$Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable
+$Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -WakeToRun
 
 foreach ($job in $Jobs) {
     $Args = "//B //Nologo `"$VbsPath`" $($job.Action) $($job.Slot)"
