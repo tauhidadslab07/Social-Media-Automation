@@ -1,0 +1,24 @@
+{
+  "name": "optimistic-brahmagupta",
+  "version": "1.0.0",
+  "description": "সম্পূর্ণ ফ্রি এবং ১০০% অটোমেটেড সোশ্যাল মিডিয়া সিস্টেম। প্রতিদিন ৪টি করে ব্র‍্যান্ডেড গ্রাফিক্স ডিজাইন হবে এবং স্বয়ংক্রিয়ভাবে **Facebook Page**, **Instagram Business**, এবং **LinkedIn**-এ পাবলিশ হয়ে যাবে।",
+  "main": "analyze_voice.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tauhidadslab07/Social-Media-Automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tauhidadslab07/Social-Media-Automation/issues"
+  },
+  "homepage": "https://github.com/tauhidadslab07/Social-Media-Automation#readme",
+  "dependencies": {
+    "puppeteer-core": "^25.16.0"
+  }
+}

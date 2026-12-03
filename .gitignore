@@ -35,4 +35,20 @@ traffic_*
 render_ads_manager.js
 generate_traffic_ad_reel.js
 reel_engine.js
+analyze_*.js
+audio_analysis_and_clean.js
+build_full_*.js
+build_ultra_realistic_reel.js
+check_claude_audio.js
+claude_reference_frames/
+claude_video_audio.aac
+copy_artifacts.js
+extract_*.js
+generate_sfx.js
+icon*.png
+inspect_*.js
+niche-pain-spy/
+process_master_audio.js
+render_*.js
+test_card.*
 
