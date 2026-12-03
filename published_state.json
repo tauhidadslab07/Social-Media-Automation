@@ -51,6 +51,78 @@
       "facebook_post_id": "1325501797313655_122126624463499771",
       "linkedin_post_id": "urn:li:share:7534241202024484864",
       "status": "PUBLISHED"
+    },
+    {
+      "day": 17,
+      "date": "2026-11-25",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-11-26",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-11-27",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-11-28",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-11-29",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-01",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-02",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 17,
+      "date": "2026-12-03",
+      "item": "Barbed Wire",
+      "facebook_post_id": null,
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
     }
   ]
 }
