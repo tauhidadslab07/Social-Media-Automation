@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 5,
+  "current_day": 6,
   "history": [
     {
       "day": 1,
@@ -40,6 +40,16 @@
       "item": "Server-Side Tracking #5",
       "facebook_post_id": "1325501797313655_122125687935499771",
       "linkedin_post_id": "urn:li:share:7532854300205686784",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 6,
+      "slot": "facebook_ads",
+      "date": "2026-12-03",
+      "item": "Facebook Ads (Europe Local): LOCAL EU ADS: STOP BLEEDING BUDGET",
+      "reddit_source": "r/FacebookAds: The Complete Facebook Ads Guide for 2027, Testing, Scaling, Creatives & Profitability",
+      "facebook_post_id": "1325501797313655_122126624463499771",
+      "linkedin_post_id": "urn:li:share:7534241202024484864",
       "status": "PUBLISHED"
     }
   ]

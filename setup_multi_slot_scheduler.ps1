@@ -1,5 +1,5 @@
 $WorkDir = "c:\Users\HP\Documents\antigravity\optimistic-brahmagupta"
-$NodeExe = (Get-Command node).Source
+$VbsPath = "$WorkDir\run_hidden.vbs"
 
 # Disable legacy single-slot task so it doesn't conflict
 if (Get-ScheduledTask -TaskName "AutoPostDaily60Days" -ErrorAction SilentlyContinue) {
@@ -18,9 +18,9 @@ $Jobs = @(
 $Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable
 
 foreach ($job in $Jobs) {
-    $Cmd = "/c cd /d `"$WorkDir`" && `"$NodeExe`" slot_automation.js $($job.Action) $($job.Slot) >> `"$WorkDir\scheduler.log`" 2>&1"
-    $TaskAction = New-ScheduledTaskAction -Execute "cmd.exe" -Argument $Cmd -WorkingDirectory $WorkDir
+    $Args = "//B //Nologo `"$VbsPath`" $($job.Action) $($job.Slot)"
+    $TaskAction = New-ScheduledTaskAction -Execute "wscript.exe" -Argument $Args -WorkingDirectory $WorkDir
     $Trigger = New-ScheduledTaskTrigger -Daily -At $job.Time
     Register-ScheduledTask -TaskName $job.Name -Action $TaskAction -Trigger $Trigger -Settings $Settings -Force | Out-Null
-    Write-Host "Registered $($job.Name) at $($job.Time) BST ($($job.Action) $($job.Slot))"
+    Write-Host "Registered hidden task $($job.Name) at $($job.Time) BST ($($job.Action) $($job.Slot))"
 }
