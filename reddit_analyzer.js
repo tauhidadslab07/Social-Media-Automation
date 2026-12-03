@@ -78,6 +78,9 @@ async function fetchRedditPosts(subreddit, hoursBack = 24) {
 
 function scorePost(post, keywords) {
   const text = `${post.title} ${post.selftext}`.toLowerCase();
+  if (/visa|passport|rent|roommate|metro|salary|job|hiring|airport|weather/.test(text) && !/ads|marketing|meta|google|capi|tracking|detailing|coating|ppf/.test(text)) {
+    return -10;
+  }
   let score = 0;
   for (const kw of keywords) {
     if (text.includes(kw)) score += 3;
