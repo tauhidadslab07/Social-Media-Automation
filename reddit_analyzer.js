@@ -21,25 +21,25 @@ loadEnv();
 const SLOT_CONFIG = {
   google_ads: {
     slot: 'google_ads',
-    label: 'Google Ads (Europe Local)',
+    label: 'Google Ads (Dubai Car Coating)',
     publishTimeBst: '3:00 PM BST',
     prepCutoffBst: '2:00 PM BST',
-    subreddits: ['PPC', 'GoogleAds', 'smallbusiness', 'digital_marketing'],
-    tagPill: 'EUROPE LOCAL • GOOGLE ADS',
+    subreddits: ['PPC', 'GoogleAds', 'dubai', 'AutoDetailing', 'smallbusiness'],
+    tagPill: 'DUBAI CAR COATING • GOOGLE ADS',
     statusBadge: '1:1 DATA RECONCILED',
-    keywords: ['google ads', 'pmax', 'performance max', 'search', 'local', 'cpc', 'shopping', 'europe', 'uk', 'germany', 'italy', 'france', 'spain', 'netherlands', 'eu', 'consent', 'gbp', 'leads', 'calls'],
-    focusPrompt: 'Target LOCAL businesses in Europe (clinics, trades, restaurants, home services, local retail in UK, Germany, France, Italy, Spain, Netherlands, etc.) struggling with Google Ads (Search, Performance Max, Local Services Ads, wasted clicks, EU Consent Mode v2, low local calls/bookings).'
+    keywords: ['google ads', 'pmax', 'performance max', 'search', 'local', 'cpc', 'dubai', 'uae', 'aed', 'car', 'coating', 'ceramic', 'ppf', 'detailing', 'tint', 'auto', 'leads', 'calls', 'whatsapp'],
+    focusPrompt: 'Target Car Coating, Ceramic Coating, PPF (Paint Protection Film), Window Tinting, and Luxury Auto Detailing businesses in DUBAI / UAE. Connect the latest Reddit PPC/Google Ads & Dubai business discussions to how Dubai car coating shops lose AED on Google Search & PMax (cheap car-wash clicks instead of high-ticket PPF/ceramic bookings, broad keyword waste, out-of-area clicks, missing WhatsApp/call conversion tracking).'
   },
   facebook_ads: {
     slot: 'facebook_ads',
-    label: 'Facebook Ads (Europe Local)',
+    label: 'Facebook Ads (Dubai Car Coating)',
     publishTimeBst: '7:00 PM BST',
     prepCutoffBst: '6:00 PM BST',
-    subreddits: ['FacebookAds', 'PPC', 'socialmedia', 'smallbusiness'],
-    tagPill: 'EUROPE LOCAL • META ADS',
+    subreddits: ['FacebookAds', 'PPC', 'dubai', 'AutoDetailing', 'socialmedia'],
+    tagPill: 'DUBAI CAR COATING • META ADS',
     statusBadge: '1:1 DATA RECONCILED',
-    keywords: ['facebook', 'meta', 'instagram', 'advantage+', 'lead', 'local', 'roas', 'cpa', 'europe', 'uk', 'eu', 'dsa', 'creative', 'targeting', 'pixel', 'whatsapp'],
-    focusPrompt: 'Target LOCAL businesses in Europe struggling with Facebook/Meta Ads (Advantage+ wasting budget outside service radius, low-quality instant lead forms, EU targeting/DSA rules, creative fatigue, or poor local bookings/messages).'
+    keywords: ['facebook', 'meta', 'instagram', 'advantage+', 'lead', 'dubai', 'uae', 'aed', 'car', 'coating', 'ceramic', 'ppf', 'detailing', 'roas', 'cpa', 'creative', 'targeting', 'whatsapp'],
+    focusPrompt: 'Target Car Coating, Ceramic Coating, PPF, and Luxury Auto Detailing businesses in DUBAI / UAE. Connect the latest Reddit Meta Ads & Dubai discussions to how Dubai car coating shops bleed AED on Facebook & Instagram Ads (price-shoppers filling instant lead forms, Advantage+ wasting budget outside Dubai luxury car-owner zones, creative fatigue, and missing CRM/WhatsApp feedback).'
   },
   server_side: {
     slot: 'server_side',
@@ -82,7 +82,7 @@ function scorePost(post, keywords) {
   for (const kw of keywords) {
     if (text.includes(kw)) score += 3;
   }
-  if (/europe|eu\b|uk\b|london|berlin|paris|italy|spain|germany|netherlands|gdpr|euro|€|£/.test(text)) {
+  if (/dubai|uae|abu dhabi|sharjah|aed|ceramic|ppf|coating|detailing|tint|car\b/.test(text)) {
     score += 6;
   }
   if (/local|service|clinic|dentist|restaurant|plumber|store|agency|lead|roas|cpa|tracking|capi/.test(text)) {
@@ -122,28 +122,28 @@ function buildFallbackContent(slotKey, posts) {
     return {
       source_reddit_title: top.title,
       source_subreddit: `r/${top.subreddit}`,
-      headline: 'EUROPEAN LOCAL ADS: STOP PAYING FOR EMPTY CLICKS',
-      concept: 'Why local businesses across Europe bleed budget on Google Ads—and how to lock in high-intent calls.',
+      headline: 'DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS',
+      concept: 'Why Dubai ceramic coating & PPF studios bleed AED on Google Ads—and how to lock in high-ticket bookings.',
       caption: buildFormattedCaption({
-        hook: '🚨 European Local Businesses: Your Google Ads budget is leaking on irrelevant clicks.',
-        problemIntro: 'If your Google Ads dashboard shows healthy clicks — but your phone isn’t ringing with real local customers — your targeting and conversion signals are misaligned.',
+        hook: '🚨 Dubai Car Coating & PPF Studios: Your Google Ads budget is leaking on cheap car-wash clicks.',
+        problemIntro: 'If your Google Ads dashboard shows healthy clicks — but your bay isn’t filling with high-ticket ceramic coating and PPF jobs — your keywords and conversion signals are misaligned.',
         bullets: [
-          '25-35% of local ad spend goes to out-of-area or low-intent searches.',
-          'Smart Bidding optimizes for cheap form fills instead of qualified local bookings.',
-          'Missing Consent Mode v2 & offline call tracking starves Google of real buyer signals.'
+          '25-35% of local ad spend goes to low-intent "cheap car wash" or out-of-Dubai searches.',
+          'Smart Bidding optimizes for cheap clicks instead of luxury car owners ready to book.',
+          'Missing Enhanced Conversions & WhatsApp/call tracking starves Google of real buyer signals.'
         ],
         costLines: [
-          '€1,500–€3,000 wasted per €10k local ad spend',
-          'Cost Per Lead jumps 25-40% higher than your local competitors',
-          'Wrong city/radius clicks draining daily budgets before noon',
-          'Broken EU Consent Mode v2 silently dropping conversion data'
+          'AED 3,000–6,000 wasted per AED 15k monthly ad spend',
+          'Cost Per Booked Bay jumps 25-40% higher than top Dubai competitors',
+          'Wrong emirate/radius clicks draining daily budgets before afternoon',
+          'Zero clarity on which keyword drove actual PPF/ceramic revenue'
         ],
         steps: [
-          '1️⃣ Geo & Search Term Lock – tighten EU city/radius rules & block junk queries → instant spend protection',
-          '2️⃣ Conversion Signal Audit – verify Google Ads Enhanced Conversions & Consent Mode v2 → real buyer optimization',
-          '3️⃣ Call & Booking Attribution – track real phone calls & booked appointments back to keywords'
+          '1️⃣ Dubai Geo & Negative Keyword Lock – block cheap wash queries & lock high-income Dubai zones → instant AED protection',
+          '2️⃣ Conversion Signal Audit – connect Google Ads Enhanced Conversions & WhatsApp/call tracking → real buyer optimization',
+          '3️⃣ High-Ticket Offer Funnel – route clicks directly to PPF & Ceramic booking pages that convert'
         ],
-        hashtags: '#GoogleAds #EuropeBusiness #LocalMarketing #PPC #LeadGeneration #TauhidAdsLab #DigitalMarketing'
+        hashtags: '#DubaiCarCoating #DubaiDetailing #GoogleAdsDubai #PPFDubai #CeramicCoatingDubai #TauhidAdsLab #DigitalMarketing'
       })
     };
   }
@@ -152,28 +152,28 @@ function buildFallbackContent(slotKey, posts) {
     return {
       source_reddit_title: top.title,
       source_subreddit: `r/${top.subreddit}`,
-      headline: 'EUROPEAN META ADS: FIX JUNK LOCAL LEADS NOW',
-      concept: 'Stop Advantage+ from burning your local budget on low-intent clicks—turn Meta Ads into booked appointments.',
+      headline: 'DUBAI CAR COATING: FIX JUNK META LEADS NOW',
+      concept: 'Stop Meta Advantage+ from burning your AED on price-shoppers—turn Instagram & FB Ads into booked PPF jobs.',
       caption: buildFormattedCaption({
-        hook: '🚨 European Local Businesses: Your Meta Ads are bringing clicks, not paying customers.',
-        problemIntro: 'If you’re seeing cheap leads in Meta Ads Manager — but nobody answers your calls or shows up — your Advantage+ setup is chasing window-shoppers.',
+        hook: '🚨 Dubai Car Coating Studios: Your Meta Ads are bringing price-shoppers, not luxury car owners.',
+        problemIntro: 'If you’re seeing cheap leads in Meta Ads Manager — but nobody replies on WhatsApp or books a ceramic/PPF package — your Advantage+ setup is chasing window-shoppers.',
         bullets: [
-          '30-40% of local Meta leads never convert because intent filters are missing.',
-          'EU privacy & targeting shifts make broad pixel-only campaigns burn cash fast.',
-          'Without CAPI feedback, Meta keeps finding tire-kickers instead of real buyers.'
+          '30-40% of Dubai Meta leads never convert because intent & car-value filters are missing.',
+          'Broad Advantage+ targeting wastes AED outside luxury residential & business hubs.',
+          'Without CAPI feedback, Meta keeps finding bargain hunters instead of high-ticket owners.'
         ],
         costLines: [
-          '€2,000–€3,500 wasted per €10k Meta ad spend',
-          'No-show & junk lead rates climbing past 50%',
-          'Creative fatigue spiking CPMs across local European markets',
-          'Zero visibility on which ad actually drove booked revenue'
+          'AED 4,000–7,000 wasted per AED 15k Meta ad spend',
+          'No-response & price-checker lead rates climbing past 50%',
+          'Creative fatigue spiking CPMs across Dubai & UAE feeds',
+          'Zero visibility on which reel or ad actually drove a booked coating job'
         ],
         steps: [
-          '1️⃣ Local Radius & Offer Hook – filter out non-buyers directly in your ad copy & creative',
-          '2️⃣ Lead Quality Gate – optimize Meta forms & WhatsApp funnels for high-intent local buyers',
-          '3️⃣ CRM + CAPI Feedback – send real booked customers back to Meta so the algorithm learns fast'
+          '1️⃣ Luxury Car-Owner Hook & Geo Lock – filter out bargain hunters directly in your creative & copy',
+          '2️⃣ WhatsApp & Lead Gate – optimize Meta forms & WhatsApp flows for serious PPF/ceramic buyers',
+          '3️⃣ CRM + CAPI Feedback – send real booked cars back to Meta so the algorithm finds more high-LTV owners'
         ],
-        hashtags: '#FacebookAds #MetaAds #EuropeLocalBusiness #LocalLeadGen #PaidSocial #TauhidAdsLab #DigitalMarketing'
+        hashtags: '#DubaiAutoDetailing #PPFDubai #MetaAdsDubai #FacebookAds #CeramicCoatingUAE #TauhidAdsLab #DigitalMarketing'
       })
     };
   }
