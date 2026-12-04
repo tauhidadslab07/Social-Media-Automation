@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 8,
+  "current_day": 9,
   "history": [
     {
       "day": 1,
@@ -142,6 +142,16 @@
       "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
       "facebook_post_id": "1325501797313655_122126888901499771",
       "linkedin_post_id": "urn:li:share:7534674167338721282",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 9,
+      "slot": "facebook_ads",
+      "date": "2026-12-05",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING INSTANT FORM BUDGET",
+      "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
+      "facebook_post_id": "1325501797313655_122126917383499771",
+      "linkedin_post_id": "urn:li:share:7534727651660300288",
       "status": "PUBLISHED"
     }
   ]
