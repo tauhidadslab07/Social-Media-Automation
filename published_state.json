@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 7,
+  "current_day": 8,
   "history": [
     {
       "day": 1,
@@ -132,6 +132,16 @@
       "reddit_source": "r/FacebookAds: Meta Custom Reports – Event Received in Events Manager but Not Available in Pivot Table Metrics",
       "facebook_post_id": "1325501797313655_122126802465499771",
       "linkedin_post_id": "urn:li:share:7534555218299170816",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 8,
+      "slot": "google_ads",
+      "date": "2026-12-04",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS",
+      "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
+      "facebook_post_id": "1325501797313655_122126888901499771",
+      "linkedin_post_id": "urn:li:share:7534674167338721282",
       "status": "PUBLISHED"
     }
   ]
