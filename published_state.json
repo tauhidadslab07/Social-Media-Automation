@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 6,
+  "current_day": 7,
   "history": [
     {
       "day": 1,
@@ -123,6 +123,16 @@
       "linkedin_post_id": null,
       "status": "FAILED",
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 7,
+      "slot": "server_side",
+      "date": "2026-12-04",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/FacebookAds: Meta Custom Reports – Event Received in Events Manager but Not Available in Pivot Table Metrics",
+      "facebook_post_id": "1325501797313655_122126802465499771",
+      "linkedin_post_id": "urn:li:share:7534555218299170816",
+      "status": "PUBLISHED"
     }
   ]
 }
