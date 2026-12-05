@@ -341,7 +341,11 @@ async function renderPoster({ headline, concept, tagPill, statusBadge, outputPat
     const page = await browser.newPage();
     await page.setViewport({ width: 1080, height: 1080, deviceScaleFactor: 1 });
     const html = buildPosterHTML({ headline, concept, tagPill, statusBadge }, profileBase64);
-    await page.setContent(html, { waitUntil: 'networkidle0' });
+    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 15000 });
+    await Promise.race([
+      page.evaluate(() => (document.fonts ? document.fonts.ready : Promise.resolve())),
+      new Promise(r => setTimeout(r, 4000))
+    ]);
     fs.mkdirSync(path.dirname(outputPath), { recursive: true });
     await page.screenshot({ path: outputPath, type: 'jpeg', quality: 94 });
     return outputPath;
