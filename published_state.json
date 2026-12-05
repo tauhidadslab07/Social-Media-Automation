@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 10,
+  "current_day": 11,
   "history": [
     {
       "day": 1,
@@ -202,6 +202,16 @@
       "reddit_source": "r/shopify: Heads up if you run a third-party cookie banner with Shopify Web Pixels",
       "facebook_post_id": "1325501797313655_122126953761499771",
       "linkedin_post_id": "urn:li:share:7534792426046226432",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 11,
+      "slot": "facebook_ads",
+      "date": "2026-12-06",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP BLEEDING AED ON META ADS",
+      "reddit_source": "r/FacebookAds: Has anyone seen a long-time winning product stop selling consistently on Meta, even with fresh creatives?",
+      "facebook_post_id": "1325501797313655_122127141693499771",
+      "linkedin_post_id": "urn:li:share:7535086480533372928",
       "status": "PUBLISHED"
     }
   ]
