@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 6,
+  "current_day": 10,
   "history": [
     {
       "day": 1,
@@ -123,6 +123,46 @@
       "linkedin_post_id": null,
       "status": "FAILED",
       "error": "ENOENT: no such file or directory, open '/home/runner/work/Social-Media-Automation/Social-Media-Automation/day_17_poster.jpg'"
+    },
+    {
+      "day": 7,
+      "slot": "server_side",
+      "date": "2026-12-04",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN TRACKING QUIETLY DRAINS YOUR AD BUDGET",
+      "reddit_source": "r/PPC: conversion tracking quietly stopped after a site update: how long did it take you to notice, and what catches it now?",
+      "facebook_post_id": "1325501797313655_122126682855499771",
+      "linkedin_post_id": "urn:li:share:7534330706160668673",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 8,
+      "slot": "facebook_ads",
+      "date": "2026-12-04",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI DETAILING ADS: STOP BLEEDING AED ON BAD LEADS",
+      "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
+      "facebook_post_id": "1325501797313655_122126845191499771",
+      "linkedin_post_id": "urn:li:share:7534616899012440064",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 9,
+      "slot": "server_side",
+      "date": "2026-12-05",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
+      "facebook_post_id": "1325501797313655_122126983221499771",
+      "linkedin_post_id": "urn:li:share:7534850686975365120",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 10,
+      "slot": "google_ads",
+      "date": "2026-12-05",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP WASTING GOOGLE BUDGET",
+      "reddit_source": "r/PPC: How are you planing budget for slow days between Xmas and NYE?",
+      "facebook_post_id": "1325501797313655_122127072183499771",
+      "linkedin_post_id": "urn:li:share:7534973372615626752",
+      "status": "PUBLISHED"
     }
   ]
 }
