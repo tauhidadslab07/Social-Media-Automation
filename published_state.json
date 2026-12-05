@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 9,
+  "current_day": 10,
   "history": [
     {
       "day": 1,
@@ -152,6 +152,16 @@
       "reddit_source": "r/PPC: One Smart+ Lead Gen ad group in Kenya for new vehicle exports: when to add countries and a separate LHD campaign?",
       "facebook_post_id": "1325501797313655_122126917383499771",
       "linkedin_post_id": "urn:li:share:7534727651660300288",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 10,
+      "slot": "server_side",
+      "date": "2026-12-05",
+      "item": "Server-Side Tracking & Meta CAPI: SHOPIFY WEBS PIXELS: STOP LOSING 30% OF CONVERSIONS",
+      "reddit_source": "r/shopify: Heads up if you run a third-party cookie banner with Shopify Web Pixels",
+      "facebook_post_id": "1325501797313655_122126953761499771",
+      "linkedin_post_id": "urn:li:share:7534792426046226432",
       "status": "PUBLISHED"
     }
   ]
