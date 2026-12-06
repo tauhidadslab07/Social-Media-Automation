@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 13,
+  "current_day": 14,
   "history": [
     {
       "day": 1,
@@ -232,6 +232,16 @@
       "reddit_source": "r/googleads: Land sales client: 1,698 clicks, $2,970 spent, only 5 leads in 5 weeks. Is this normal for this niche?",
       "facebook_post_id": "1325501797313655_122127347445499771",
       "linkedin_post_id": "urn:li:share:7535397847584911360",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 14,
+      "slot": "facebook_ads",
+      "date": "2026-12-07",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP SCALING BROKEN META BUDGETS",
+      "reddit_source": "r/PPC: Meta ecommerce: how do you measure marginal CPA when a budget increase reduces profit?",
+      "facebook_post_id": "1325501797313655_122127377919499771",
+      "linkedin_post_id": "urn:li:share:7535448500684333058",
       "status": "PUBLISHED"
     }
   ]
