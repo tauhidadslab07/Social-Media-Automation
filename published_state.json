@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 11,
+  "current_day": 12,
   "history": [
     {
       "day": 1,
@@ -212,6 +212,16 @@
       "reddit_source": "r/FacebookAds: Has anyone seen a long-time winning product stop selling consistently on Meta, even with fresh creatives?",
       "facebook_post_id": "1325501797313655_122127141693499771",
       "linkedin_post_id": "urn:li:share:7535086480533372928",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 12,
+      "slot": "server_side",
+      "date": "2026-12-06",
+      "item": "Server-Side Tracking & Meta CAPI: META ADS CPA SURGE: FIX YOUR BROKEN CAPI",
+      "reddit_source": "r/FacebookAds: Has anyone seen a long-time winning product stop selling consistently on Meta, even with fresh creatives?",
+      "facebook_post_id": "1325501797313655_122127170133499771",
+      "linkedin_post_id": "urn:li:share:7535143061413089280",
       "status": "PUBLISHED"
     }
   ]
