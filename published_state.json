@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 12,
+  "current_day": 13,
   "history": [
     {
       "day": 1,
@@ -222,6 +222,16 @@
       "reddit_source": "r/FacebookAds: Has anyone seen a long-time winning product stop selling consistently on Meta, even with fresh creatives?",
       "facebook_post_id": "1325501797313655_122127170133499771",
       "linkedin_post_id": "urn:li:share:7535143061413089280",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 13,
+      "slot": "google_ads",
+      "date": "2026-12-06",
+      "item": "Google Ads (Dubai Car Coating): DUBAI PPF & DETAILING: STOP BURNING BUDGET ON CHEAP CLICKS",
+      "reddit_source": "r/googleads: Land sales client: 1,698 clicks, $2,970 spent, only 5 leads in 5 weeks. Is this normal for this niche?",
+      "facebook_post_id": "1325501797313655_122127347445499771",
+      "linkedin_post_id": "urn:li:share:7535397847584911360",
       "status": "PUBLISHED"
     }
   ]
