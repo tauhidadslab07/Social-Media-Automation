@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 15,
+  "current_day": 16,
   "history": [
     {
       "day": 1,
@@ -252,6 +252,16 @@
       "reddit_source": "r/FacebookAds: I spent ~$1,900 on Meta ads for my travel eSIM store in 5 weeks. Meta says it brought $233 back. Here's what I learned.",
       "facebook_post_id": "1325501797313655_122127410367499771",
       "linkedin_post_id": "urn:li:share:7535508301313200128",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 16,
+      "slot": "google_ads",
+      "date": "2026-12-08",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED ON ZERO IMPRESSIONS",
+      "reddit_source": "r/googleads: $150/day Google Search campaign for a painting company. 62 exact match keywords and only 3 impressions on day one. What am I missing?",
+      "facebook_post_id": "1325501797313655_122127664659499771",
+      "linkedin_post_id": "urn:li:share:7535833729710202881",
       "status": "PUBLISHED"
     }
   ]
