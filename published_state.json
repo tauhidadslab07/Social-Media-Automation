@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 14,
+  "current_day": 15,
   "history": [
     {
       "day": 1,
@@ -242,6 +242,16 @@
       "reddit_source": "r/PPC: Meta ecommerce: how do you measure marginal CPA when a budget increase reduces profit?",
       "facebook_post_id": "1325501797313655_122127377919499771",
       "linkedin_post_id": "urn:li:share:7535448500684333058",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 15,
+      "slot": "server_side",
+      "date": "2026-12-07",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN TRACKING: STOP BURNING CASH ON BLIND ADS",
+      "reddit_source": "r/FacebookAds: I spent ~$1,900 on Meta ads for my travel eSIM store in 5 weeks. Meta says it brought $233 back. Here's what I learned.",
+      "facebook_post_id": "1325501797313655_122127410367499771",
+      "linkedin_post_id": "urn:li:share:7535508301313200128",
       "status": "PUBLISHED"
     }
   ]
