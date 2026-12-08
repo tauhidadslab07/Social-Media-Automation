@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 19,
+  "current_day": 20,
   "history": [
     {
       "day": 1,
@@ -360,6 +360,16 @@
       "reddit_source": "r/PPC: Pain management clinic on Google Search: $5.2k in 2 months, 2 booked patients. What am I missing?",
       "facebook_post_id": "1325501797313655_122127874131499771",
       "linkedin_post_id": "urn:li:share:7536175655412060162",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 20,
+      "slot": "facebook_ads",
+      "date": "2026-12-09",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: FIX JUNK META LEADS NOW",
+      "reddit_source": "r/FacebookAds: No Facebook messages",
+      "facebook_post_id": "1325501797313655_122127895077499771",
+      "linkedin_post_id": "urn:li:share:7536216086015365120",
       "status": "PUBLISHED"
     }
   ]
