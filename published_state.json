@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 10,
+  "current_day": 17,
   "history": [
     {
       "day": 1,
@@ -202,6 +202,74 @@
       "reddit_source": "r/shopify: Heads up if you run a third-party cookie banner with Shopify Web Pixels",
       "facebook_post_id": "1325501797313655_122126953761499771",
       "linkedin_post_id": "urn:li:share:7534792426046226432",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 11,
+      "slot": "server_side",
+      "date": "2026-12-06",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN TRACKING & CAPI: STOP BLEEDING AD SPEND",
+      "reddit_source": "r/FacebookAds: Is Meta ads performing extremely poorly today? (India)",
+      "facebook_post_id": "1325501797313655_122127120885499771",
+      "linkedin_post_id": "urn:li:share:7535055455270633473",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 12,
+      "slot": "google_ads",
+      "date": "2026-12-06",
+      "item": "Google Ads (Dubai Car Coating): DUBAI PPF ADS: STOP BLEEDING AED ON BAD CLICKS",
+      "reddit_source": "r/googleads: Land sales client: 1,698 clicks, $2,970 spent, only 5 leads in 5 weeks. Is this normal for this niche?",
+      "facebook_post_id": "1325501797313655_122127236613499771",
+      "linkedin_post_id": "urn:li:share:7535266933600927759",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-07",
+      "item": "Server-Side Tracking #13",
+      "facebook_post_id": "1325501797313655_122127526503499771",
+      "linkedin_post_id": "urn:li:share:7535650242738765824",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 14,
+      "slot": "google_ads",
+      "date": "2026-12-07",
+      "item": "Google Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP WASTING PPF BUDGET",
+      "reddit_source": "r/dubai: Dealer put swirls in my ceramic coated car",
+      "facebook_post_id": "1325501797313655_122127527949499771",
+      "linkedin_post_id": "urn:li:share:7535651757796794368",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 15,
+      "slot": "server_side",
+      "date": "2026-12-08",
+      "item": "Server-Side Tracking & Meta CAPI: META CAPI FAIL: STOP FEEDING ZUCKERBERG FAKE DATA",
+      "reddit_source": "r/FacebookAds: Should i add CAPI directly to my winning campaign ?",
+      "facebook_post_id": "1325501797313655_122127636189499771",
+      "linkedin_post_id": "urn:li:share:7535785675401482241",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 16,
+      "slot": "facebook_ads",
+      "date": "2026-12-08",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: FIX JUNK META LEADS NOW",
+      "reddit_source": "r/dubai: An Architect in Dubai? Is it worth it?",
+      "facebook_post_id": "1325501797313655_122127802365499771",
+      "linkedin_post_id": "urn:li:share:7536052032189898752",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 17,
+      "slot": "google_ads",
+      "date": "2026-12-08",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS",
+      "reddit_source": "r/PPC: Ads coming to Gemini App",
+      "facebook_post_id": "1325501797313655_122127804393499771",
+      "linkedin_post_id": "urn:li:share:7536053925456662528",
       "status": "PUBLISHED"
     }
   ]

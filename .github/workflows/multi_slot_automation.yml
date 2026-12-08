@@ -2,9 +2,10 @@ name: Tauhid Ads Lab - 3-Slot Reddit Automation
 
 on:
   schedule:
-    # 1. Google Ads (Europe Local): Prep at 1:30 PM BST (07:30 UTC), Publish at 3:00 PM BST (09:00 UTC)
+    # 1. Google Ads (Dubai Car Coating): Prep at 1:30 PM BST (07:30 UTC), Publish at 3:00 PM BST (09:00 UTC), 9:00 PM BST (15:00 UTC) fallback
     - cron: '30 7 * * *'
     - cron: '0 9 * * *'
+    - cron: '0 15 * * *'
     # 2. Facebook Ads (Europe Local): Prep at 5:30 PM BST (11:30 UTC), Publish at 7:00 PM BST (13:00 UTC)
     - cron: '30 11 * * *'
     - cron: '0 13 * * *'
@@ -62,7 +63,7 @@ jobs:
                 echo "action=prep" >> $GITHUB_OUTPUT
                 echo "slot=google_ads" >> $GITHUB_OUTPUT
                 ;;
-              "0 9 * * *")
+              "0 9 * * *"|"0 15 * * *")
                 echo "action=publish" >> $GITHUB_OUTPUT
                 echo "slot=google_ads" >> $GITHUB_OUTPUT
                 ;;
