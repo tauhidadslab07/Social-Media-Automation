@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 17,
+  "current_day": 18,
   "history": [
     {
       "day": 1,
@@ -272,6 +272,16 @@
       "reddit_source": "r/PPC: how many conversion actions do you count as primary in a lead gen account?",
       "facebook_post_id": "1325501797313655_122127701469499771",
       "linkedin_post_id": "urn:li:share:7535896782212415489",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 18,
+      "slot": "server_side",
+      "date": "2026-12-08",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN TRACKING FIXES: STOP EXPLAINING GHOST DATA GAPS",
+      "reddit_source": "r/analytics: When a tracking fix changes last month's numbers, how do you present the before and after?",
+      "facebook_post_id": "1325501797313655_122127738669499771",
+      "linkedin_post_id": "urn:li:share:7535951764915716096",
       "status": "PUBLISHED"
     }
   ]
