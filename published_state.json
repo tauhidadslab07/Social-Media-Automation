@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 16,
+  "current_day": 17,
   "history": [
     {
       "day": 1,
@@ -262,6 +262,16 @@
       "reddit_source": "r/googleads: $150/day Google Search campaign for a painting company. 62 exact match keywords and only 3 impressions on day one. What am I missing?",
       "facebook_post_id": "1325501797313655_122127664659499771",
       "linkedin_post_id": "urn:li:share:7535833729710202881",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 17,
+      "slot": "facebook_ads",
+      "date": "2026-12-08",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING BUDGET ON JUNK LEADS",
+      "reddit_source": "r/PPC: how many conversion actions do you count as primary in a lead gen account?",
+      "facebook_post_id": "1325501797313655_122127701469499771",
+      "linkedin_post_id": "urn:li:share:7535896782212415489",
       "status": "PUBLISHED"
     }
   ]
