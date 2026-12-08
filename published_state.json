@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 18,
+  "current_day": 19,
   "history": [
     {
       "day": 1,
@@ -350,6 +350,16 @@
       "reddit_source": "r/analytics: When a tracking fix changes last month's numbers, how do you present the before and after?",
       "facebook_post_id": "1325501797313655_122127738669499771",
       "linkedin_post_id": "urn:li:share:7535951764915716096",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 19,
+      "slot": "google_ads",
+      "date": "2026-12-09",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED ON CHEAP CLICKS",
+      "reddit_source": "r/PPC: Pain management clinic on Google Search: $5.2k in 2 months, 2 booked patients. What am I missing?",
+      "facebook_post_id": "1325501797313655_122127874131499771",
+      "linkedin_post_id": "urn:li:share:7536175655412060162",
       "status": "PUBLISHED"
     }
   ]
