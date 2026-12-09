@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 20,
+  "current_day": 21,
   "history": [
     {
       "day": 1,
@@ -370,6 +370,16 @@
       "reddit_source": "r/FacebookAds: No Facebook messages",
       "facebook_post_id": "1325501797313655_122127895077499771",
       "linkedin_post_id": "urn:li:share:7536216086015365120",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 21,
+      "slot": "server_side",
+      "date": "2026-12-09",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/PPC: I built a lightweight Chrome extension to audit Shopify Meta/TikTok/GA4/GTM pixels & apps in 1 click without giving spy extensions <all_urls> access",
+      "facebook_post_id": "1325501797313655_122127923721499771",
+      "linkedin_post_id": "urn:li:share:7536278581484728320",
       "status": "PUBLISHED"
     }
   ]
