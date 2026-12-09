@@ -15,14 +15,14 @@
     "server_side": {
       "slot": "server_side",
       "label": "Server-Side Tracking & Meta CAPI",
-      "date": "2026-12-08",
-      "preparedAt": "2026-12-07T19:21:47.520Z",
-      "source_subreddit": "r/FacebookAds",
-      "source_reddit_title": "Should i add CAPI directly to my winning campaign ?",
-      "headline": "META ADS CONVERSIONS: STOP RELYING ON BROKEN BROWSER PIXELS",
-      "concept": "Fix your missing sales and fake order attribution with proper Server-Side Tracking and Meta CAPI deduplication.",
-      "caption": "🚨 Your Meta Ads Manager is lying to you about your true ROAS and wasted ad spend.\n\nRelying solely on client-side browser tracking means iOS updates and ad blockers are eating up to 35% of your true conversion data. Without proper Meta CAPI and event_id deduplication, you are optimizing your campaigns in the dark.\n\n→ Browser cookies are dying fast due to Safari ITP and aggressive ad blockers.\n→ Missing event_id deduplication causes Meta to double-count browser and server events.\n→ Low Event Match Quality (EMQ) scores ruin your CBO campaign learning phase.\n\nHere's what this setup actually costs you:\n✘ Up to 35% of conversions completely missing from Ads Manager\n✘ Inflated Cost Per Acquisition (CPA) destroying your profit margins\n✘ Wasted ad spend on poorly optimized retargeting audiences\n✘ Blind scaling decisions based on severely inaccurate data\n\nI'll find your exact leak in 5 minutes. No sales pitch. No slides.\n\nI'll check 3 things:\n1️⃣ Drop your website URL and current setup in my DMs for a rapid assessment.\n2️⃣ I will analyze your browser vs. server-side event tracking and deduplication setup.\n3️⃣ Get a clear action plan to fix your tracking and boost your Event Match Quality instantly.\n\nStop the bleed. Lower your CPA. Restore the margins you've been missing.\n\n🌐 Visit : http://tauhidadslab.com/\n📲 Call / WhatsApp : +8801624608468\n📅 Book a Free 30-Min Strategy Call: https://calendly.com/tauhidadslab/30min\n\n#TauhidAdsLab #DigitalMarketing #ServerSideTracking #MetaCAPI #ConversionTracking #GA4 #GoogleTagManager #PerformanceMarketing",
-      "posterPath": "c:\\Users\\HP\\Documents\\antigravity\\optimistic-brahmagupta\\queue\\poster_server_side.jpg"
+      "date": "2026-12-09",
+      "preparedAt": "2026-12-09T03:30:23.776Z",
+      "source_subreddit": "r/PPC",
+      "source_reddit_title": "I built a lightweight Chrome extension to audit Shopify Meta/TikTok/GA4/GTM pixels & apps in 1 click without giving spy extensions <all_urls> access",
+      "headline": "BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "concept": "25-35% of real conversion signals vanish without clean Meta CAPI & GTM server-side deduplication.",
+      "caption": "🚨 Your ad dashboard is lying to you.\n\nIf your platform reporting doesn’t match your real bank deposits — your server-side tracking is broken, and your ad algorithm is optimizing on pure fiction.\n\n→ 25-35% of your real conversion data is vanishing under iOS & ad blockers.\n→ Meta Advantage+ & Google Smart Bidding are chasing cheap clicks — not high-LTV buyers.\n→ Your ROAS number? Inflated or blind. Your CPA? Higher than it should be.\n\nHere's what this setup actually costs you:\n✘ $3,000–$4,000 lost per $10k ad spend\n✘ CPA jumps 20-30% higher than it should be\n✘ ROAS drops 15-25% below true performance\n✘ GDPR compliance risk from unhashed or misconfigured events\n\nI'll find your exact leak in 5 minutes. No sales pitch. No slides.\n\nI'll check 3 things:\n1️⃣ Server-Side Pulse – verify CNAME, SSL & CAPI endpoint → 100% conversion capture\n2️⃣ Attribution Integrity – audit event_id deduplication & EMQ scores → no more fake ROAS\n3️⃣ Cross-Platform Sync – compare backend revenue, Ads Manager & bank deposits → find the exact leak\n\nStop the bleed. Lower your CPA. Restore the margins you've been missing.\n\n🌐 Visit : http://tauhidadslab.com/\n📲 Call / WhatsApp : +8801624608468\n📅 Book a Free 30-Min Strategy Call: https://calendly.com/tauhidadslab/30min\n\n#ServerSideTracking #MetaCAPI #GoogleTagManager #GA4 #AdSpendLeak #TauhidAdsLab #DigitalMarketing",
+      "posterPath": "/home/runner/work/Social-Media-Automation/Social-Media-Automation/queue/poster_server_side.jpg"
     },
     "google_ads": {
       "slot": "google_ads",
