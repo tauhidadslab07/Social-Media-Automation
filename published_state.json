@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 21,
+  "current_day": 22,
   "history": [
     {
       "day": 1,
@@ -380,6 +380,16 @@
       "reddit_source": "r/PPC: I built a lightweight Chrome extension to audit Shopify Meta/TikTok/GA4/GTM pixels & apps in 1 click without giving spy extensions <all_urls> access",
       "facebook_post_id": "1325501797313655_122127923721499771",
       "linkedin_post_id": "urn:li:share:7536278581484728320",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 22,
+      "slot": "google_ads",
+      "date": "2026-12-10",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP WASTING GOOGLE ADS BUDGET",
+      "reddit_source": "r/AutoDetailing: Ceramic high spots?",
+      "facebook_post_id": "1325501797313655_122128107099499771",
+      "linkedin_post_id": "urn:li:share:7536579182797996032",
       "status": "PUBLISHED"
     }
   ]
