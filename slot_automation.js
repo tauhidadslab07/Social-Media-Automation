@@ -41,6 +41,32 @@ function isPaused() {
   return state.paused === true || process.env.AUTO_POST_DISABLED === 'true';
 }
 
+async function isPublishedOnRemote(slotKey, bstDate) {
+  if (process.env.GITHUB_ACTIONS === 'true') return false;
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    const res = await fetch(
+      `https://api.github.com/repos/tauhidadslab07/Social-Media-Automation/contents/published_state.json?t=${Date.now()}`,
+      {
+        headers: {
+          Accept: 'application/vnd.github.raw+json',
+          'User-Agent': 'TauhidAdsLab-LocalBackup/1.0'
+        },
+        signal: controller.signal
+      }
+    );
+    clearTimeout(timer);
+    if (!res.ok) return false;
+    const remoteState = await res.json();
+    return (remoteState.history || []).some(
+      h => h.slot === slotKey && h.date === bstDate && h.status === 'PUBLISHED'
+    );
+  } catch {
+    return false;
+  }
+}
+
 async function waitForInternet(maxRetries = 10, delayMs = 15000) {
   const dnsPromises = require('dns').promises;
   for (let i = 1; i <= maxRetries; i++) {
@@ -65,6 +91,11 @@ async function prepSlot(slotKey, { force = false, skipTelegram = false } = {}) {
   }
 
   const bstDate = getBstDateStr();
+  if (!force && (await isPublishedOnRemote(slotKey, bstDate))) {
+    console.log(`[Sync] Cloud already published ${cfg.label} for ${bstDate}. Skipping local prep.`);
+    return null;
+  }
+
   const queue = readJson(QUEUE_PATH, { slots: {} });
   const existing = queue.slots?.[slotKey];
 
@@ -142,6 +173,11 @@ async function publishSlot(slotKey, { force = false } = {}) {
   );
   if (!force && alreadyPublished) {
     console.log(`[Publish] ${cfg.label} already published today (${bstDate}). Skipping.`);
+    return;
+  }
+
+  if (!force && (await isPublishedOnRemote(slotKey, bstDate))) {
+    console.log(`[Sync] Cloud already published ${cfg.label} for ${bstDate}. Skipping duplicate local publish.`);
     return;
   }
 
