@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 22,
+  "current_day": 23,
   "history": [
     {
       "day": 1,
@@ -390,6 +390,16 @@
       "reddit_source": "r/AutoDetailing: Ceramic high spots?",
       "facebook_post_id": "1325501797313655_122128107099499771",
       "linkedin_post_id": "urn:li:share:7536579182797996032",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 23,
+      "slot": "facebook_ads",
+      "date": "2026-12-10",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED",
+      "reddit_source": "r/AutoDetailing: Ceramic high spots?",
+      "facebook_post_id": "1325501797313655_122128133319499771",
+      "linkedin_post_id": "urn:li:share:7536638694598807554",
       "status": "PUBLISHED"
     }
   ]
