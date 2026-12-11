@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 24,
+  "current_day": 25,
   "history": [
     {
       "day": 1,
@@ -410,6 +410,16 @@
       "reddit_source": "r/FacebookAds: our cheapest cost-per-lead landing page was quietly our worst for revenue. anyone else seen this?",
       "facebook_post_id": "1325501797313655_122128165773499771",
       "linkedin_post_id": "urn:li:share:7536702548368560129",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 25,
+      "slot": "google_ads",
+      "date": "2026-12-11",
+      "item": "Google Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP BURNING PPC BUDGET",
+      "reddit_source": "r/smallbusiness: Small business owners: What has been your experience with Facebook and Instagram ads?",
+      "facebook_post_id": "1325501797313655_122128322151499771",
+      "linkedin_post_id": "urn:li:share:7536978636202127360",
       "status": "PUBLISHED"
     }
   ]
