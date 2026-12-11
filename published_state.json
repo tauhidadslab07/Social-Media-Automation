@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 26,
+  "current_day": 27,
   "history": [
     {
       "day": 1,
@@ -430,6 +430,16 @@
       "reddit_source": "r/FacebookAds: Meta ads bring B2B inquiries but they don't qualify or respond. Where do we start diagnosing?",
       "facebook_post_id": "1325501797313655_122128354461499771",
       "linkedin_post_id": "urn:li:share:7537038201727860736",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 27,
+      "slot": "server_side",
+      "date": "2026-12-11",
+      "item": "Server-Side Tracking & Meta CAPI: DUPLICATE PURCHASE EVENTS: STOP INFLATING YOUR ROAS",
+      "reddit_source": "r/GoogleTagManager: Purchase tag firing again every time someone reloads the order confirmation page, how I stop it in GTM",
+      "facebook_post_id": "1325501797313655_122128385541499771",
+      "linkedin_post_id": "urn:li:share:7537087886114856961",
       "status": "PUBLISHED"
     }
   ]
