@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 25,
+  "current_day": 26,
   "history": [
     {
       "day": 1,
@@ -420,6 +420,16 @@
       "reddit_source": "r/smallbusiness: Small business owners: What has been your experience with Facebook and Instagram ads?",
       "facebook_post_id": "1325501797313655_122128322151499771",
       "linkedin_post_id": "urn:li:share:7536978636202127360",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 26,
+      "slot": "facebook_ads",
+      "date": "2026-12-11",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: STOP WASTING AED ON UNQUALIFIED LEADS",
+      "reddit_source": "r/FacebookAds: Meta ads bring B2B inquiries but they don't qualify or respond. Where do we start diagnosing?",
+      "facebook_post_id": "1325501797313655_122128354461499771",
+      "linkedin_post_id": "urn:li:share:7537038201727860736",
       "status": "PUBLISHED"
     }
   ]
