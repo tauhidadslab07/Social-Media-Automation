@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 28,
+  "current_day": 29,
   "history": [
     {
       "day": 1,
@@ -450,6 +450,16 @@
       "reddit_source": "r/dubai: High speed WiFi Areas",
       "facebook_post_id": "1325501797313655_122128524249499771",
       "linkedin_post_id": "urn:li:share:7537338526556856320",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 29,
+      "slot": "facebook_ads",
+      "date": "2026-12-12",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI AUTO DETAILING: FIX META LEAD GEN",
+      "reddit_source": "r/PPC: Testing vs scaling structure for Meta lead gen when winners never graduate?",
+      "facebook_post_id": "1325501797313655_122128551555499771",
+      "linkedin_post_id": "urn:li:share:7537400098637529088",
       "status": "PUBLISHED"
     }
   ]
