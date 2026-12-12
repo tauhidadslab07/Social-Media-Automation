@@ -2,16 +2,15 @@ name: Tauhid Ads Lab - 3-Slot Reddit Automation
 
 on:
   schedule:
-    # 1. Google Ads (Dubai Car Coating): Prep at 1:30 PM BST (07:30 UTC), Publish at 3:00 PM BST (09:00 UTC), 9:00 PM BST (15:00 UTC) fallback
+    # 1. Google Ads (Dubai Car Coating): Prep at 1:30 PM BST (07:30 UTC), Publish at 3:00 PM BST (09:00 UTC)
     - cron: '30 7 * * *'
     - cron: '0 9 * * *'
-    - cron: '0 15 * * *'
-    # 2. Facebook Ads (Europe Local): Prep at 5:30 PM BST (11:30 UTC), Publish at 7:00 PM BST (13:00 UTC)
+    # 2. Facebook Ads (Dubai Car Coating): Prep at 5:30 PM BST (11:30 UTC), Publish at 7:00 PM BST (13:00 UTC)
     - cron: '30 11 * * *'
     - cron: '0 13 * * *'
-    # 3. Server-Side Tracking / Meta CAPI: Prep at 12:00 AM BST (18:00 UTC), Publish at 1:00 AM BST (19:00 UTC)
-    - cron: '0 18 * * *'
+    # 3. Server-Side Tracking / Meta CAPI: Prep at 1:00 AM BST (19:00 UTC), Publish at 2:00 AM BST (20:00 UTC)
     - cron: '0 19 * * *'
+    - cron: '0 20 * * *'
 
   workflow_dispatch:
     inputs:
@@ -35,6 +34,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: social-automation-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   run-slot:
@@ -63,7 +66,7 @@ jobs:
                 echo "action=prep" >> $GITHUB_OUTPUT
                 echo "slot=google_ads" >> $GITHUB_OUTPUT
                 ;;
-              "0 9 * * *"|"0 15 * * *")
+              "0 9 * * *")
                 echo "action=publish" >> $GITHUB_OUTPUT
                 echo "slot=google_ads" >> $GITHUB_OUTPUT
                 ;;
@@ -75,11 +78,11 @@ jobs:
                 echo "action=publish" >> $GITHUB_OUTPUT
                 echo "slot=facebook_ads" >> $GITHUB_OUTPUT
                 ;;
-              "0 18 * * *")
+              "0 19 * * *")
                 echo "action=prep" >> $GITHUB_OUTPUT
                 echo "slot=server_side" >> $GITHUB_OUTPUT
                 ;;
-              "0 19 * * *")
+              "0 20 * * *")
                 echo "action=publish" >> $GITHUB_OUTPUT
                 echo "slot=server_side" >> $GITHUB_OUTPUT
                 ;;
@@ -109,4 +112,5 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add published_state.json daily_queue.json queue/ || true
           git commit -m "chore(auto): update ${{ steps.target.outputs.slot }} ${{ steps.target.outputs.action }} [skip ci]" || echo "No changes to commit"
+          git pull --rebase origin master || true
           git push || true
