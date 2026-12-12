@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 27,
+  "current_day": 28,
   "history": [
     {
       "day": 1,
@@ -440,6 +440,16 @@
       "reddit_source": "r/GoogleTagManager: Purchase tag firing again every time someone reloads the order confirmation page, how I stop it in GTM",
       "facebook_post_id": "1325501797313655_122128385541499771",
       "linkedin_post_id": "urn:li:share:7537087886114856961",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 28,
+      "slot": "google_ads",
+      "date": "2026-12-12",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP WASTING BUDGET",
+      "reddit_source": "r/dubai: High speed WiFi Areas",
+      "facebook_post_id": "1325501797313655_122128524249499771",
+      "linkedin_post_id": "urn:li:share:7537338526556856320",
       "status": "PUBLISHED"
     }
   ]
