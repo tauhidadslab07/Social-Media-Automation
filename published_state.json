@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 29,
+  "current_day": 30,
   "history": [
     {
       "day": 1,
@@ -460,6 +460,16 @@
       "reddit_source": "r/PPC: Testing vs scaling structure for Meta lead gen when winners never graduate?",
       "facebook_post_id": "1325501797313655_122128551555499771",
       "linkedin_post_id": "urn:li:share:7537400098637529088",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 30,
+      "slot": "server_side",
+      "date": "2026-12-12",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/analytics: a/b testing stack, how much has yours changed in the last few years?",
+      "facebook_post_id": "1325501797313655_122128579791499771",
+      "linkedin_post_id": "urn:li:share:7537456411186921472",
       "status": "PUBLISHED"
     }
   ]
