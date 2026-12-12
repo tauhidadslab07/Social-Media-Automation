@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 26,
+  "current_day": 30,
   "history": [
     {
       "day": 1,
@@ -428,6 +428,126 @@
       "reddit_source": "r/AutoDetailing: Marks on New Paint From Unknown Source",
       "facebook_post_id": "1325501797313655_122128574127499771",
       "linkedin_post_id": "urn:li:share:7537450005864017920",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 19,
+      "slot": "google_ads",
+      "date": "2026-12-09",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED ON CHEAP CLICKS",
+      "reddit_source": "r/PPC: Pain management clinic on Google Search: $5.2k in 2 months, 2 booked patients. What am I missing?",
+      "facebook_post_id": "1325501797313655_122127874131499771",
+      "linkedin_post_id": "urn:li:share:7536175655412060162",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 20,
+      "slot": "facebook_ads",
+      "date": "2026-12-09",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: FIX JUNK META LEADS NOW",
+      "reddit_source": "r/FacebookAds: No Facebook messages",
+      "facebook_post_id": "1325501797313655_122127895077499771",
+      "linkedin_post_id": "urn:li:share:7536216086015365120",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 21,
+      "slot": "server_side",
+      "date": "2026-12-09",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/PPC: I built a lightweight Chrome extension to audit Shopify Meta/TikTok/GA4/GTM pixels & apps in 1 click without giving spy extensions <all_urls> access",
+      "facebook_post_id": "1325501797313655_122127923721499771",
+      "linkedin_post_id": "urn:li:share:7536278581484728320",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 22,
+      "slot": "google_ads",
+      "date": "2026-12-10",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP WASTING GOOGLE ADS BUDGET",
+      "reddit_source": "r/AutoDetailing: Ceramic high spots?",
+      "facebook_post_id": "1325501797313655_122128107099499771",
+      "linkedin_post_id": "urn:li:share:7536579182797996032",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 23,
+      "slot": "facebook_ads",
+      "date": "2026-12-10",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED",
+      "reddit_source": "r/AutoDetailing: Ceramic high spots?",
+      "facebook_post_id": "1325501797313655_122128133319499771",
+      "linkedin_post_id": "urn:li:share:7536638694598807554",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 24,
+      "slot": "server_side",
+      "date": "2026-12-10",
+      "item": "Server-Side Tracking & Meta CAPI: DASHBOARD LIES: WHY CHEAP LEADS KILL REVENUE",
+      "reddit_source": "r/FacebookAds: our cheapest cost-per-lead landing page was quietly our worst for revenue. anyone else seen this?",
+      "facebook_post_id": "1325501797313655_122128165773499771",
+      "linkedin_post_id": "urn:li:share:7536702548368560129",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 25,
+      "slot": "google_ads",
+      "date": "2026-12-11",
+      "item": "Google Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP BURNING PPC BUDGET",
+      "reddit_source": "r/smallbusiness: Small business owners: What has been your experience with Facebook and Instagram ads?",
+      "facebook_post_id": "1325501797313655_122128322151499771",
+      "linkedin_post_id": "urn:li:share:7536978636202127360",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 26,
+      "slot": "facebook_ads",
+      "date": "2026-12-11",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: STOP WASTING AED ON UNQUALIFIED LEADS",
+      "reddit_source": "r/FacebookAds: Meta ads bring B2B inquiries but they don't qualify or respond. Where do we start diagnosing?",
+      "facebook_post_id": "1325501797313655_122128354461499771",
+      "linkedin_post_id": "urn:li:share:7537038201727860736",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 27,
+      "slot": "server_side",
+      "date": "2026-12-11",
+      "item": "Server-Side Tracking & Meta CAPI: DUPLICATE PURCHASE EVENTS: STOP INFLATING YOUR ROAS",
+      "reddit_source": "r/GoogleTagManager: Purchase tag firing again every time someone reloads the order confirmation page, how I stop it in GTM",
+      "facebook_post_id": "1325501797313655_122128385541499771",
+      "linkedin_post_id": "urn:li:share:7537087886114856961",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 28,
+      "slot": "google_ads",
+      "date": "2026-12-12",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP WASTING BUDGET",
+      "reddit_source": "r/dubai: High speed WiFi Areas",
+      "facebook_post_id": "1325501797313655_122128524249499771",
+      "linkedin_post_id": "urn:li:share:7537338526556856320",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 29,
+      "slot": "facebook_ads",
+      "date": "2026-12-12",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI AUTO DETAILING: FIX META LEAD GEN",
+      "reddit_source": "r/PPC: Testing vs scaling structure for Meta lead gen when winners never graduate?",
+      "facebook_post_id": "1325501797313655_122128551555499771",
+      "linkedin_post_id": "urn:li:share:7537400098637529088",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 30,
+      "slot": "server_side",
+      "date": "2026-12-12",
+      "item": "Server-Side Tracking & Meta CAPI: BROKEN SERVER-SIDE TRACKING IS DRAINING YOUR ROAS",
+      "reddit_source": "r/analytics: a/b testing stack, how much has yours changed in the last few years?",
+      "facebook_post_id": "1325501797313655_122128579791499771",
+      "linkedin_post_id": "urn:li:share:7537456411186921472",
       "status": "PUBLISHED"
     }
   ]
