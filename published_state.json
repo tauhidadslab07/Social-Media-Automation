@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 30,
+  "current_day": 31,
   "history": [
     {
       "day": 1,
@@ -548,6 +548,16 @@
       "reddit_source": "r/analytics: a/b testing stack, how much has yours changed in the last few years?",
       "facebook_post_id": "1325501797313655_122128579791499771",
       "linkedin_post_id": "urn:li:share:7537456411186921472",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 31,
+      "slot": "google_ads",
+      "date": "2026-12-13",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP WASTING BUDGET",
+      "reddit_source": "r/PPC: What should I do?",
+      "facebook_post_id": "1325501797313655_122128718007499771",
+      "linkedin_post_id": "urn:li:share:7537681878187679744",
       "status": "PUBLISHED"
     }
   ]
