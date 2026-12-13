@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 32,
+  "current_day": 33,
   "history": [
     {
       "day": 1,
@@ -568,6 +568,16 @@
       "reddit_source": "r/dubai: Dr doom in Dubai",
       "facebook_post_id": "1325501797313655_122128751481499771",
       "linkedin_post_id": "urn:li:share:7537742909224280064",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 33,
+      "slot": "server_side",
+      "date": "2026-12-13",
+      "item": "Server-Side Tracking & Meta CAPI: COOKIE LEAKS & BROKEN TRACKING: STOP FLYING BLIND",
+      "reddit_source": "r/shopify: How to check if \"reject all\" on the website actually blocks everthing.",
+      "facebook_post_id": "1325501797313655_122128779003499771",
+      "linkedin_post_id": "urn:li:share:7537794187220496384",
       "status": "PUBLISHED"
     }
   ]
