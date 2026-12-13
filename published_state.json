@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 31,
+  "current_day": 32,
   "history": [
     {
       "day": 1,
@@ -558,6 +558,16 @@
       "reddit_source": "r/PPC: What should I do?",
       "facebook_post_id": "1325501797313655_122128718007499771",
       "linkedin_post_id": "urn:li:share:7537681878187679744",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 32,
+      "slot": "facebook_ads",
+      "date": "2026-12-13",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: STOP BURNING AED ON BAD LEADS",
+      "reddit_source": "r/dubai: Dr doom in Dubai",
+      "facebook_post_id": "1325501797313655_122128751481499771",
+      "linkedin_post_id": "urn:li:share:7537742909224280064",
       "status": "PUBLISHED"
     }
   ]
