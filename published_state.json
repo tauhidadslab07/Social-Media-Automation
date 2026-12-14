@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 34,
+  "current_day": 35,
   "history": [
     {
       "day": 1,
@@ -588,6 +588,16 @@
       "reddit_source": "r/AutoDetailing: Another PPF Post...",
       "facebook_post_id": "1325501797313655_122128935087499771",
       "linkedin_post_id": "urn:li:share:7538038803681136640",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 35,
+      "slot": "facebook_ads",
+      "date": "2026-12-14",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING AED",
+      "reddit_source": "r/dubai: Australian Marketer Recently Moved to Dubai – Looking for Performance Marketing Opportunities 🇦🇺🇦🇪",
+      "facebook_post_id": "1325501797313655_122128960803499771",
+      "linkedin_post_id": "urn:li:share:7538091605526994944",
       "status": "PUBLISHED"
     }
   ]
