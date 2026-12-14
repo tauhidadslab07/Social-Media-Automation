@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 35,
+  "current_day": 36,
   "history": [
     {
       "day": 1,
@@ -598,6 +598,16 @@
       "reddit_source": "r/dubai: Australian Marketer Recently Moved to Dubai – Looking for Performance Marketing Opportunities 🇦🇺🇦🇪",
       "facebook_post_id": "1325501797313655_122128960803499771",
       "linkedin_post_id": "urn:li:share:7538091605526994944",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 36,
+      "slot": "server_side",
+      "date": "2026-12-14",
+      "item": "Server-Side Tracking & Meta CAPI: OFF-SITE BOOKING GAPS: FIX YOUR BROKEN TRACKING",
+      "reddit_source": "r/GoogleTagManager: Best way to set up centralized, scalable click tracking in GTM (100+ buttons, off-site booking) that feeds both Meta and GA4 audiences?",
+      "facebook_post_id": "1325501797313655_122128989447499771",
+      "linkedin_post_id": "urn:li:share:7538164326906507264",
       "status": "PUBLISHED"
     }
   ]
