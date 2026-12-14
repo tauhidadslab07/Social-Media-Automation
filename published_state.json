@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 33,
+  "current_day": 34,
   "history": [
     {
       "day": 1,
@@ -578,6 +578,16 @@
       "reddit_source": "r/shopify: How to check if \"reject all\" on the website actually blocks everthing.",
       "facebook_post_id": "1325501797313655_122128779003499771",
       "linkedin_post_id": "urn:li:share:7537794187220496384",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 34,
+      "slot": "google_ads",
+      "date": "2026-12-14",
+      "item": "Google Ads (Dubai Car Coating): DUBAI PPF ADS: STOP BURNING AED ON CHEAP CAR WASH CLICKS",
+      "reddit_source": "r/AutoDetailing: Another PPF Post...",
+      "facebook_post_id": "1325501797313655_122128935087499771",
+      "linkedin_post_id": "urn:li:share:7538038803681136640",
       "status": "PUBLISHED"
     }
   ]
