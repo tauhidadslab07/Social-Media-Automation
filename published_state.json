@@ -629,6 +629,16 @@
       "facebook_post_id": "1325501797313655_122129208003499771",
       "linkedin_post_id": "urn:li:share:7538550334588235776",
       "status": "PUBLISHED"
+    },
+    {
+      "day": 39,
+      "slot": "server_side",
+      "date": "2026-12-15",
+      "item": "Server-Side Tracking & Meta CAPI: WHATSAPP SALES TRACKING: STOP LOSING YOUR OFFLINE CONVERSIONS",
+      "facebook_post_id": "1325501797313655_122129249097499771",
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
     }
   ]
 }
