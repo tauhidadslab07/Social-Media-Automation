@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 36,
+  "current_day": 38,
   "history": [
     {
       "day": 1,
@@ -608,6 +608,26 @@
       "reddit_source": "r/GoogleTagManager: Best way to set up centralized, scalable click tracking in GTM (100+ buttons, off-site booking) that feeds both Meta and GA4 audiences?",
       "facebook_post_id": "1325501797313655_122128989447499771",
       "linkedin_post_id": "urn:li:share:7538164326906507264",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 37,
+      "slot": "facebook_ads",
+      "date": "2026-12-15",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP BLEEDING AED ON META",
+      "reddit_source": "r/PPC: We ran ChatGPT ads for a month to sell a done-for-you service: $797, 1,477 clicks, 0 booked calls",
+      "facebook_post_id": "1325501797313655_122129090535499771",
+      "linkedin_post_id": "urn:li:share:7538314482943537152",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 38,
+      "slot": "server_side",
+      "date": "2026-12-15",
+      "item": "Server-Side Tracking & Meta CAPI: META CAPI FAILURES: STOP BLEEDING ATTRIBUTION",
+      "reddit_source": "r/FacebookAds: Meta events not getting attributed",
+      "facebook_post_id": "1325501797313655_122129103441499771",
+      "linkedin_post_id": "urn:li:share:7538340862695522304",
       "status": "PUBLISHED"
     }
   ]
