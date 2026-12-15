@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 36,
+  "current_day": 37,
   "history": [
     {
       "day": 1,
@@ -608,6 +608,16 @@
       "reddit_source": "r/GoogleTagManager: Best way to set up centralized, scalable click tracking in GTM (100+ buttons, off-site booking) that feeds both Meta and GA4 audiences?",
       "facebook_post_id": "1325501797313655_122128989447499771",
       "linkedin_post_id": "urn:li:share:7538164326906507264",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 37,
+      "slot": "google_ads",
+      "date": "2026-12-15",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS",
+      "reddit_source": "r/googleads: Performance Max CPC is 3x higher than Standard Shopping, with significantly lower ROAS. What am I missing?",
+      "facebook_post_id": "1325501797313655_122129171793499771",
+      "linkedin_post_id": "urn:li:share:7538486167868981248",
       "status": "PUBLISHED"
     }
   ]
