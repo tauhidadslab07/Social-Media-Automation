@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 37,
+  "current_day": 38,
   "history": [
     {
       "day": 1,
@@ -618,6 +618,16 @@
       "reddit_source": "r/googleads: Performance Max CPC is 3x higher than Standard Shopping, with significantly lower ROAS. What am I missing?",
       "facebook_post_id": "1325501797313655_122129171793499771",
       "linkedin_post_id": "urn:li:share:7538486167868981248",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 38,
+      "slot": "facebook_ads",
+      "date": "2026-12-15",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING: FIX JUNK META LEADS NOW",
+      "reddit_source": "r/AutoDetailing: new to maintaining a full PPF and ceramic coated car. is adam’s waterless okay for spot cleaning?",
+      "facebook_post_id": "1325501797313655_122129208003499771",
+      "linkedin_post_id": "urn:li:share:7538550334588235776",
       "status": "PUBLISHED"
     }
   ]
