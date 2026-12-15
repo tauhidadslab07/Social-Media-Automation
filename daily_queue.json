@@ -15,13 +15,13 @@
     "server_side": {
       "slot": "server_side",
       "label": "Server-Side Tracking & Meta CAPI",
-      "date": "2026-12-14",
-      "preparedAt": "2026-12-14T08:30:21.963Z",
-      "source_subreddit": "r/GoogleTagManager",
-      "source_reddit_title": "Best way to set up centralized, scalable click tracking in GTM (100+ buttons, off-site booking) that feeds both Meta and GA4 audiences?",
-      "headline": "OFF-SITE BOOKING GAPS: FIX YOUR BROKEN TRACKING",
-      "concept": "Stop losing conversion data when users jump to external booking platforms like Vagaro.",
-      "caption": "🚨 Is your off-site booking platform blinding your Meta and GA4 attribution data?\n\nWhen your customers leave your WordPress site to complete a booking on an external platform, standard client-side pixels completely lose the trail. You end up flying blind, optimizing ads on incomplete data while wasting budget on dead ends.\n\n→ Cross-domain user journeys break native client-side cookies\n→ Missing event_id deduplication inflates reported conversion numbers\n→ Safari ITP blocking silently deletes up to 35% of your referral attribution\n\nHere's what this setup actually costs you:\n✘ Wasted ad spend chasing phantom ROAS\n✘ Higher CPA due to unoptimized Meta CAPI matching scores\n✘ Lost lead data on multi-step off-site booking funnels\n✘ Zero visibility into true campaign profitability across GA4\n\nI'll find your exact leak in 5 minutes. No sales pitch. No slides.\n\nI'll check 3 things:\n1️⃣ Audit your current GTM container, cross-domain setup, and off-site redirect triggers\n2️⃣ Implement robust Server-Side Tracking with Meta CAPI and proper event deduplication\n3️⃣ Get a custom action plan to fix your tracking gaps and stop bleeding ad budget\n\nStop the bleed. Lower your CPA. Restore the margins you've been missing.\n\n🌐 Visit : http://tauhidadslab.com/\n📲 Call / WhatsApp : +8801624608468\n📅 Book a Free 30-Min Strategy Call: https://calendly.com/tauhidadslab/30min\n\n#TauhidAdsLab #ServerSideTracking #MetaCAPI #GoogleTagManager #GA4 #ConversionTracking #DigitalMarketing #PPC",
+      "date": "2026-12-15",
+      "preparedAt": "2026-12-15T14:34:46.711Z",
+      "source_subreddit": "r/FacebookAds",
+      "source_reddit_title": "How to sent event data back to meta when selling products through Whatsapp?",
+      "headline": "WHATSAPP SALES TRACKING: STOP LOSING YOUR OFFLINE CONVERSIONS",
+      "concept": "Bridging chat-based sales with server-side tracking so Meta actually optimizes for buyers, not just random clicks.",
+      "caption": "🚨 Getting WhatsApp inquiries that convert, but your Meta dashboard shows zero ROAS?\n\nRelying purely on standard pixel events means Meta's algorithm is flying blind on your actual revenue. Manual CRM labeling isn't enough to feed the algorithm what it needs to scale.\n\n→ 30-40% of high-intent buyers switch to WhatsApp or offline chats before purchasing\n→ Standard browser pixels drop 35% of conversion signals due to ad blockers and ITP\n→ Meta optimizes for cheap leads instead of high-value buyers because offline data is missing\n\nHere's what this setup actually costs you:\n✘ Wasted ad spend on low-quality chat inquirers\n✘ Higher CPA due to unoptimized machine learning\n✘ Lost revenue attribution on direct messaging sales\n✘ Blind scaling decisions driven by incomplete data\n\nI'll find your exact leak in 5 minutes. No sales pitch. No slides.\n\nI'll check 3 things:\n1️⃣ Send your website lead and WhatsApp click data to my quick audit\n2️⃣ I analyze your CAPI setup and event deduplication gaps\n3️⃣ We map offline conversions back to Meta for true ROAS tracking\n\nStop the bleed. Lower your CPA. Restore the margins you've been missing.\n\n🌐 Visit : http://tauhidadslab.com/\n📲 Call / WhatsApp : +8801624608468\n📅 Book a Free 30-Min Strategy Call: https://calendly.com/tauhidadslab/30min\n\n#TauhidAdsLab #ServerSideTracking #MetaCAPI #ConversionAPI #WhatsAppMarketing #PerformanceMarketing #DataPrivacy #DigitalMarketing",
       "posterPath": "/home/runner/work/Social-Media-Automation/Social-Media-Automation/queue/poster_server_side.jpg"
     },
     "google_ads": {
