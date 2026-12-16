@@ -689,6 +689,16 @@
       "linkedin_post_id": null,
       "status": "FAILED",
       "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
+    },
+    {
+      "day": 39,
+      "slot": "google_ads",
+      "date": "2026-12-17",
+      "item": "Google Ads (Dubai Car Coating): DUBAI AUTO DETAILING: STOP BURNING AED ON CHEAP CLICKS",
+      "facebook_post_id": "1325501797313655_122129499117499771",
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
     }
   ]
 }
