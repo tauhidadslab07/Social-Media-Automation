@@ -659,6 +659,16 @@
       "linkedin_post_id": null,
       "status": "FAILED",
       "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
+    },
+    {
+      "day": 39,
+      "slot": "google_ads",
+      "date": "2026-12-16",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS",
+      "facebook_post_id": "1325501797313655_122129360877499771",
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
     }
   ]
 }
