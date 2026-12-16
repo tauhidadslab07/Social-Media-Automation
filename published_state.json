@@ -679,6 +679,16 @@
       "linkedin_post_id": null,
       "status": "FAILED",
       "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
+    },
+    {
+      "day": 39,
+      "slot": "server_side",
+      "date": "2026-12-16",
+      "item": "Server-Side Tracking & Meta CAPI: META LEAD GEN: FIX YOUR BROKEN CAPI SETUP",
+      "facebook_post_id": "1325501797313655_122129403861499771",
+      "linkedin_post_id": null,
+      "status": "FAILED",
+      "error": "LinkedIn register failed: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
     }
   ]
 }
