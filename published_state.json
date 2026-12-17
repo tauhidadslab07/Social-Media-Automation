@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 39,
+  "current_day": 40,
   "history": [
     {
       "day": 1,
@@ -728,6 +728,16 @@
       "reddit_source": "r/PPC: Google Ads for a psychologist: Should I hire a professional or keep learning through trial and error?",
       "facebook_post_id": "1325501797313655_122129662965499771",
       "linkedin_post_id": "urn:li:share:7539353420529565696",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 40,
+      "slot": "facebook_ads",
+      "date": "2026-12-18",
+      "item": "Facebook Ads (Dubai Car Coating): DUBAI CAR COATING ADS: STOP BURNING BUDGET ON PRICE-SHOPPERS",
+      "reddit_source": "r/PPC: Every sales call we got from Paraguay came from a multi-country Meta ad set. When do you split countries out?",
+      "facebook_post_id": "1325501797313655_122129684487499771",
+      "linkedin_post_id": "urn:li:share:7539391449604407296",
       "status": "PUBLISHED"
     }
   ]
