@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 40,
+  "current_day": 41,
   "history": [
     {
       "day": 1,
@@ -738,6 +738,16 @@
       "reddit_source": "r/PPC: Every sales call we got from Paraguay came from a multi-country Meta ad set. When do you split countries out?",
       "facebook_post_id": "1325501797313655_122129684487499771",
       "linkedin_post_id": "urn:li:share:7539391449604407296",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 41,
+      "slot": "server_side",
+      "date": "2026-12-18",
+      "item": "Server-Side Tracking & Meta CAPI: ATTRIBUTION GAPS: STOP BLINDLY BLEEDING AD SPEND",
+      "reddit_source": "r/FacebookAds: Meta has claimed only 3 purchases while the store has taken many more orders. How do I handle this attribution gap?",
+      "facebook_post_id": "1325501797313655_122129723337499771",
+      "linkedin_post_id": "urn:li:share:7539469597305896960",
       "status": "PUBLISHED"
     }
   ]
