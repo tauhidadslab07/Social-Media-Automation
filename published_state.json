@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 41,
+  "current_day": 42,
   "history": [
     {
       "day": 1,
@@ -748,6 +748,16 @@
       "reddit_source": "r/FacebookAds: Meta has claimed only 3 purchases while the store has taken many more orders. How do I handle this attribution gap?",
       "facebook_post_id": "1325501797313655_122129723337499771",
       "linkedin_post_id": "urn:li:share:7539469597305896960",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 42,
+      "slot": "google_ads",
+      "date": "2026-12-18",
+      "item": "Google Ads (Dubai Car Coating): DUBAI CAR COATING: STOP PAYING FOR EMPTY CLICKS",
+      "reddit_source": "r/dubai: Looking for auto finance in Dubai for a car worth AED 250,000 with a 20% down payment.",
+      "facebook_post_id": "1325501797313655_122129861175499771",
+      "linkedin_post_id": "urn:li:share:7539715476017397760",
       "status": "PUBLISHED"
     }
   ]
