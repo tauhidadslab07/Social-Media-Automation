@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "current_day": 42,
+  "current_day": 43,
   "history": [
     {
       "day": 1,
@@ -758,6 +758,16 @@
       "reddit_source": "r/dubai: Looking for auto finance in Dubai for a car worth AED 250,000 with a 20% down payment.",
       "facebook_post_id": "1325501797313655_122129861175499771",
       "linkedin_post_id": "urn:li:share:7539715476017397760",
+      "status": "PUBLISHED"
+    },
+    {
+      "day": 43,
+      "slot": "server_side",
+      "date": "2026-12-19",
+      "item": "Server-Side Tracking & Meta CAPI: ATTRIBUTION GAP: STOP LOSING CONVERSIONS TO BROKEN TRACKING",
+      "reddit_source": "r/FacebookAds: Meta has claimed only 3 purchases while the store has taken many more orders. How do I handle this attribution gap?",
+      "facebook_post_id": "1325501797313655_122129916717499771",
+      "linkedin_post_id": "urn:li:share:7539831986643808256",
       "status": "PUBLISHED"
     }
   ]
